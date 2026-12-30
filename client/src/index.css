@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #0b0e11;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.bg-casino-radial {
+  background:
+    radial-gradient(circle at 50% 18%, rgba(17, 107, 73, 0.22) 0%, rgba(11, 14, 17, 0) 48%),
+    radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.06) 0%, rgba(11, 14, 17, 0) 65%),
+    linear-gradient(180deg, #0c1014 0%, #090c0f 100%);
+}
+
+.felt-surface {
+  background:
+    radial-gradient(ellipse at 50% 42%, #137450 0%, #0d5238 45%, #073322 86%, #052619 100%);
+  position: relative;
+}
+
+.felt-surface::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0.14;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.35) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+.table-rail {
+  background: linear-gradient(180deg, #2d241c 0%, #1d1610 45%, #120e0a 100%);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.78),
+    0 4px 12px rgba(0, 0, 0, 0.55),
+    inset 0 2px 3px rgba(255, 224, 150, 0.14),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.75);
+}
+
+.poker-table-container {
+  container-type: inline-size;
+}
+
+.card-back-pattern {
+  background-color: #102a43;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(212, 175, 55, 0.22) 0px,
+      rgba(212, 175, 55, 0.22) 2px,
+      transparent 2px,
+      transparent 8px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(212, 175, 55, 0.22) 0px,
+      rgba(212, 175, 55, 0.22) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+}
+
+.gold-border-glow {
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.55),
+    0 0 24px rgba(212, 175, 55, 0.32);
+}
+
+/* Custom sleek range slider for raise sizing */
+input[type='range'].poker-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.45), rgba(232, 201, 106, 0.9));
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type='range'].poker-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #f4e4b0 0%, #d4af37 60%, #a47f1b 100%);
+  border: 2px solid #0b0e11;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6), 0 0 10px rgba(212, 175, 55, 0.5);
+  cursor: pointer;
+}
+
+input[type='range'].poker-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #f4e4b0 0%, #d4af37 60%, #a47f1b 100%);
+  border: 2px solid #0b0e11;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+/* Thin dark scrollbar */
+.slim-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.slim-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+.slim-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.35);
+}

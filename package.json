@@ -1,0 +1,19 @@
+{
+  "name": "poker-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "POKER LAB — Real-time multiplayer Texas Hold'em platform with heuristic AI opponents",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:server": "npm --prefix server run build",
+    "build:client": "npm --prefix client run build",
+    "build": "npm run build:server && npm run build:client",
+    "test": "npm --prefix server test",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
