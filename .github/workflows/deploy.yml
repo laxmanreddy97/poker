@@ -37,8 +37,8 @@ jobs:
 
       - name: Build production frontend
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-          VITE_SERVER_URL: ${{ vars.VITE_SERVER_URL || secrets.VITE_SERVER_URL }}
+          VITE_BASE_PATH: /poker/
+          VITE_SERVER_URL: ${{ vars.VITE_SERVER_URL || secrets.VITE_SERVER_URL || 'https://poker-lab-server.onrender.com' }}
         run: npm run build
 
       - name: Upload Pages artifact

@@ -26,6 +26,7 @@ export function createPokerSocket(): Socket {
   return io(SERVER_URL, {
     autoConnect: true,
     transports: ['websocket', 'polling'],
+    secure: SERVER_URL.startsWith('https://'),
     reconnection: true,
     reconnectionAttempts: Infinity,
     reconnectionDelay: 1000,
