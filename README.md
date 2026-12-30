@@ -105,7 +105,7 @@ npm run build
 2. In [Render](https://render.com/), create a **New Web Service** connected to your repo (or use **Blueprint** to read `render.yaml`).
 3. Configure:
    - **Root Directory:** `server`
-   - **Build Command:** `npm install && npm run build`
+   - **Build Command:** `npm ci --include=dev && npm run build` *(required so pinned `typescript@5.9.3` and `@types/*` install even with `NODE_ENV=production`)*
    - **Start Command:** `npm start`
    - **Health Check Path:** `/health`
 4. Set environment variables:
