@@ -1,4 +1,4 @@
-# POKER LAB
+# POKERYES
 
 > **Play. Think. Outsmart.**
 
